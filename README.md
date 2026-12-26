@@ -12,5 +12,5 @@ Pense à faire une copie : Réglages → Créer une sauvegarde → Enregistrer d
 3. Ouvrir l'application **depuis son icône** : elle ne partage pas ses données avec Safari.
 
 ## Fichiers
-- `app.js` : écrans, agenda, enregistrement. `plan.js` : compréhension des phrases, recettes, étapes.
+- `app.js` : écrans, agenda, enregistrement. `plan.js` : compréhension des phrases, menus, étapes. `recettes.js` : recettes de base.
 - À chaque modification, augmenter la version `V` dans `sw.js`, sinon l'iPhone garde l'ancienne.
